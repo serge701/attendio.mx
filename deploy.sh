@@ -24,7 +24,7 @@ echo "→ Versión:     $(git log -1 --format='%h %s (%cr)')"
 
 mkdir -p "$TARGET/data"
 
-EXCLUDES=(--exclude '.git' --exclude '.gitignore' --exclude 'deploy.sh' --exclude 'README.md'
+EXCLUDES=(--exclude '.git' --exclude '.gitignore' --exclude '.gitattributes' --exclude 'deploy.sh' --exclude 'README.md'
           --exclude 'data/' --exclude 'config.local.php')
 
 if command -v rsync >/dev/null 2>&1; then
