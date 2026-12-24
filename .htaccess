@@ -2,7 +2,7 @@ Options -Indexes
 DirectoryIndex index.html
 
 # Archivos internos: nunca se sirven
-<FilesMatch "^(config(\.local)?\.php|.*\.md|.*\.sh|\.git(ignore|attributes))$">
+<FilesMatch "^(config(\.local)?\.php|.*\.md|.*\.sh|\.git(ignore|attributes)|\.attendio-deploy)$">
     Require all denied
 </FilesMatch>
 RedirectMatch 404 /\.git
