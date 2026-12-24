@@ -1,0 +1,12 @@
+# Datos generados en el servidor (solicitudes de demo, límite por IP)
+data/*
+!data/.htaccess
+
+# Configuración propia de cada servidor
+config.local.php
+
+# Sistema / editores
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

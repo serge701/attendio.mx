@@ -1,0 +1,639 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <title>Attendio · Reloj checador en la nube para pymes en México</title>
+    <meta name="description" content="Controla la asistencia de tu equipo con relojes ZKTeco conectados a la nube. Checadas en tiempo real, reportes para nómina y registro electrónico de jornada conforme a la LFT. Instalación incluida.">
+    <link rel="canonical" href="https://attendio.mx/">
+    <meta name="theme-color" content="#0b1530">
+
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="es_MX">
+    <meta property="og:site_name" content="Attendio">
+    <meta property="og:url" content="https://attendio.mx/">
+    <meta property="og:title" content="Attendio · El reloj checador de tu pyme, ahora en la nube">
+    <meta property="og:description" content="Checadas en tiempo real, reportes listos para nómina y cumplimiento del registro electrónico de jornada.">
+    <meta property="og:image" content="https://attendio.mx/assets/img/logo_b.png">
+    <meta name="twitter:card" content="summary">
+
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/img/favicon-32.png">
+    <link rel="apple-touch-icon" href="assets/img/favicon-180.png">
+
+    <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="assets/fonts/fonts.css">
+    <link rel="stylesheet" href="assets/icons/tabler-icons.min.css">
+    <link rel="stylesheet" href="assets/css/site.css">
+
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Attendio",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web",
+        "url": "https://attendio.mx/",
+        "description": "Control de asistencia en la nube para pymes en México con relojes checadores ZKTeco (ADMS).",
+        "offers": {"@type": "AggregateOffer", "priceCurrency": "MXN", "lowPrice": "599", "highPrice": "1999"},
+        "publisher": {"@type": "Organization", "name": "Ninubo", "url": "https://ninubo.com"}
+    }
+    </script>
+</head>
+<!-- Número de WhatsApp a 10 dígitos (sin +52). Vacío = el botón no se muestra. -->
+<body data-whatsapp="8995073462">
+
+<!-- Aviso: reforma de 46 horas -->
+<div class="topbar" id="topbar">
+    <div class="container topbar-inner">
+        <span class="topbar-pill"><i class="ti ti-scale"></i> Reforma laboral</span>
+        <span class="topbar-text" data-countdown-text>La jornada máxima baja a <b>46 horas semanales</b> el 1 de enero de 2027. ¿Tu control de asistencia está listo?</span>
+        <a href="#ley" class="topbar-link">Ver qué cambia <i class="ti ti-arrow-right"></i></a>
+    </div>
+</div>
+
+<!-- Navegación -->
+<header class="nav" id="nav">
+    <div class="container nav-inner">
+        <a href="#inicio" class="nav-brand" aria-label="Attendio, inicio">
+            <img src="assets/img/mark.png" alt="" class="nav-mark">
+            <img src="assets/img/wordmark_w.png" alt="Attendio" class="nav-word nav-word-light">
+            <img src="assets/img/wordmark_b.png" alt="Attendio" class="nav-word nav-word-dark">
+        </a>
+        <nav class="nav-links" id="navLinks">
+            <a href="#como-funciona">Cómo funciona</a>
+            <a href="#funciones">Funciones</a>
+            <a href="#ley">Cumplimiento LFT</a>
+            <a href="#precios">Precios</a>
+            <a href="#preguntas">Preguntas</a>
+            <a href="https://app.attendio.mx/" class="nav-login"><i class="ti ti-login-2"></i> Entrar</a>
+        </nav>
+        <div class="nav-cta">
+            <a href="#contacto" class="btn btn-primary btn-sm">Agenda una demo</a>
+            <button class="nav-toggle" id="navToggle" aria-label="Abrir menú" aria-expanded="false"><i class="ti ti-menu-2"></i></button>
+        </div>
+    </div>
+</header>
+
+<main>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+    <div class="hero-bg" aria-hidden="true"><span class="glow glow-1"></span><span class="glow glow-2"></span></div>
+    <div class="container hero-grid">
+        <div class="hero-copy">
+            <span class="eyebrow eyebrow-dark"><span class="live-dot"></span> Control de asistencia para pymes mexicanas</span>
+            <h1>El reloj checador de tu pyme, <span class="grad">ahora en la nube.</span></h1>
+            <p class="lead">Conectamos tus relojes ZKTeco a Internet para que veas quién llegó, quién no y cuántas horas trabajó cada persona, en tiempo real y desde cualquier lugar. Sin USB, sin Excel y sin una computadora encendida en la oficina.</p>
+            <div class="hero-actions">
+                <a href="#contacto" class="btn btn-primary btn-lg"><i class="ti ti-calendar-event"></i> Agenda una demo gratis</a>
+                <a href="#como-funciona" class="btn btn-ghost btn-lg"><i class="ti ti-player-play"></i> Ver cómo funciona</a>
+            </div>
+            <ul class="hero-checks">
+                <li><i class="ti ti-circle-check"></i> Instalación incluida</li>
+                <li><i class="ti ti-circle-check"></i> Listo para la LFT</li>
+                <li><i class="ti ti-circle-check"></i> Pago mensual, sin contratos largos</li>
+            </ul>
+        </div>
+
+        <!-- Demo en vivo -->
+        <div class="hero-demo" aria-label="Demostración animada del tablero de Attendio">
+            <div class="demo-window">
+                <div class="demo-bar">
+                    <span></span><span></span><span></span>
+                    <div class="demo-url"><i class="ti ti-lock"></i> app.attendio.mx/tablero</div>
+                </div>
+                <div class="demo-body">
+                    <div class="demo-head">
+                        <div>
+                            <div class="demo-kicker">Hoy · <span data-demo-date></span></div>
+                            <div class="demo-title">Tablero en vivo</div>
+                        </div>
+                        <div class="demo-clock" data-demo-clock>08:00:00</div>
+                    </div>
+                    <div class="demo-kpis">
+                        <div class="demo-ring" style="--p:0" data-demo-ring><span><b data-demo-pct>0%</b><small>asistencia</small></span></div>
+                        <div class="demo-kpi"><b data-demo-ontime>0</b><small><i class="dot dot-green"></i>A tiempo</small></div>
+                        <div class="demo-kpi"><b data-demo-late>0</b><small><i class="dot dot-orange"></i>Retardos</small></div>
+                        <div class="demo-kpi"><b data-demo-pending>14</b><small><i class="dot dot-gray"></i>Por llegar</small></div>
+                    </div>
+                    <div class="demo-feed-title"><span class="live-dot"></span> Checadas en vivo</div>
+                    <ul class="demo-feed" data-demo-feed></ul>
+                </div>
+            </div>
+
+            <div class="demo-device" aria-hidden="true">
+                <div class="device-screen">
+                    <div class="device-scan"><i class="ti ti-face-id"></i><span class="scan-line"></span></div>
+                    <div class="device-msg" data-device-msg>Acerca tu rostro</div>
+                    <div class="device-time" data-device-time>08:00</div>
+                </div>
+                <div class="device-brand">ZKTeco · ADMS</div>
+            </div>
+            <div class="demo-sync" aria-hidden="true"><i class="ti ti-cloud-upload"></i> <span data-demo-sync>Sincronizado</span></div>
+        </div>
+    </div>
+
+    <div class="container hero-strip">
+        <div><i class="ti ti-bolt"></i><span><b>Segundos</b> entre la checada y tu pantalla</span></div>
+        <div><i class="ti ti-device-desktop-off"></i><span><b>Cero</b> servidores o software que instalar</span></div>
+        <div><i class="ti ti-building-store"></i><span><b>Todas</b> tus sucursales en un solo lugar</span></div>
+        <div><i class="ti ti-fingerprint"></i><span>Rostro, huella, palma o tarjeta</span></div>
+    </div>
+</section>
+
+<!-- ANTES / DESPUÉS -->
+<section class="section" id="problema">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">El problema</span>
+            <h2>¿Así se ve hoy tu control de asistencia?</h2>
+            <p>La mayoría de los relojes checadores guardan las checadas adentro del aparato. Sacarlas cuesta tiempo cada quincena, y lo que no se revisa a tiempo se paga.</p>
+        </div>
+
+        <div class="compare reveal">
+            <div class="compare-switch" role="tablist">
+                <button class="active" data-compare="antes" role="tab"><i class="ti ti-mood-sad"></i> Sin Attendio</button>
+                <button data-compare="despues" role="tab"><i class="ti ti-mood-happy"></i> Con Attendio</button>
+                <span class="compare-thumb"></span>
+            </div>
+            <div class="compare-grid" data-compare-panel="antes">
+                <div class="compare-card bad"><i class="ti ti-usb"></i><h3>USB cada quincena</h3><p>Alguien va al reloj, descarga el archivo y lo pasa a una computadora.</p></div>
+                <div class="compare-card bad"><i class="ti ti-file-spreadsheet"></i><h3>Horas cuadradas en Excel</h3><p>Fórmulas a mano para retardos, faltas y horas extra. Un error y la nómina sale mal.</p></div>
+                <div class="compare-card bad"><i class="ti ti-eye-off"></i><h3>Te enteras tarde</h3><p>Una falta o un retardo se descubre días después, cuando ya no se puede hacer nada.</p></div>
+                <div class="compare-card bad"><i class="ti ti-building"></i><h3>Una sucursal a la vez</h3><p>Cada reloj es una isla. Para ver todo hay que juntar archivos de cada lugar.</p></div>
+            </div>
+            <div class="compare-grid" data-compare-panel="despues" hidden>
+                <div class="compare-card good"><i class="ti ti-cloud-check"></i><h3>Todo llega solo</h3><p>Cada checada sube a la nube en segundos. Nadie tiene que ir por ella.</p></div>
+                <div class="compare-card good"><i class="ti ti-calculator"></i><h3>Horas ya calculadas</h3><p>Retardos, faltas, horas ordinarias y extra según el horario de cada persona.</p></div>
+                <div class="compare-card good"><i class="ti ti-bell-ringing"></i><h3>Lo ves en el momento</h3><p>Desde el celular sabes quién llegó, quién no y quién sigue trabajando.</p></div>
+                <div class="compare-card good"><i class="ti ti-building-community"></i><h3>Todas tus sucursales</h3><p>Uno o diez relojes, en un mismo tablero y en un mismo reporte.</p></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CÓMO FUNCIONA -->
+<section class="section section-soft" id="como-funciona">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Cómo funciona</span>
+            <h2>De la firma a la primera checada, sin complicaciones</h2>
+            <p>Nosotros nos encargamos de la parte técnica. Tú solo das de alta a tu equipo.</p>
+        </div>
+        <ol class="steps" data-steps>
+            <li class="step reveal">
+                <span class="step-num">1</span>
+                <div class="step-icon"><i class="ti ti-file-certificate"></i></div>
+                <h3>Contratas tu plan</h3>
+                <p>Elige el plan según el número de empleados y relojes. Pagas mes a mes.</p>
+            </li>
+            <li class="step reveal">
+                <span class="step-num">2</span>
+                <div class="step-icon"><i class="ti ti-tool"></i></div>
+                <h3>Instalamos tu reloj</h3>
+                <p>Lo conectamos a tu Internet y lo asociamos a tu empresa. Si ya tienes un ZKTeco compatible, lo aprovechamos.</p>
+            </li>
+            <li class="step reveal">
+                <span class="step-num">3</span>
+                <div class="step-icon"><i class="ti ti-users-plus"></i></div>
+                <h3>Das de alta a tu equipo</h3>
+                <p>Cada empleado que agregas en Attendio aparece solo en el reloj, listo para registrar su rostro o huella.</p>
+            </li>
+            <li class="step reveal">
+                <span class="step-num">4</span>
+                <div class="step-icon"><i class="ti ti-chart-dots-3"></i></div>
+                <h3>Empiezan a checar</h3>
+                <p>Desde el primer día ves la asistencia en vivo y tus reportes se arman solos.</p>
+            </li>
+        </ol>
+    </div>
+</section>
+
+<!-- RECORRIDO DEL PRODUCTO -->
+<section class="section" id="funciones">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">El sistema</span>
+            <h2>Todo lo que necesitas para controlar la asistencia</h2>
+            <p>Un panel claro, pensado para dueños y encargados de pymes, no para expertos en sistemas.</p>
+        </div>
+
+        <div class="tour reveal">
+            <div class="tour-tabs" role="tablist">
+                <button class="active" data-tour="tablero" role="tab"><i class="ti ti-layout-dashboard"></i><span><b>Tablero en vivo</b><small>Quién llegó, al momento</small></span></button>
+                <button data-tour="tarjeta" role="tab"><i class="ti ti-calendar-time"></i><span><b>Tarjeta de tiempos</b><small>Cada día de cada persona</small></span></button>
+                <button data-tour="relojes" role="tab"><i class="ti ti-device-tablet"></i><span><b>Empleados y relojes</b><small>Sincronización automática</small></span></button>
+                <button data-tour="reportes" role="tab"><i class="ti ti-file-export"></i><span><b>Reportes y nómina</b><small>PDF, Excel/CSV y JSON</small></span></button>
+                <div class="tour-progress"><span data-tour-progress></span></div>
+            </div>
+
+            <div class="tour-stage">
+                <!-- Tablero -->
+                <div class="tour-panel active" data-tour-panel="tablero">
+                    <div class="mock">
+                        <div class="mock-row mock-kpis">
+                            <div class="mk"><i class="ti ti-circle-check c-green"></i><b>38</b><small>A tiempo</small></div>
+                            <div class="mk"><i class="ti ti-clock-exclamation c-orange"></i><b>3</b><small>Retardos</small></div>
+                            <div class="mk"><i class="ti ti-circle-x c-red"></i><b>1</b><small>Faltas</small></div>
+                            <div class="mk"><i class="ti ti-beach c-blue"></i><b>2</b><small>Vacaciones</small></div>
+                        </div>
+                        <div class="mock-card">
+                            <div class="mock-card-title">Últimos 7 días</div>
+                            <div class="mock-bars">
+                                <div style="--h:86%;--l:8%"><span></span><small>Jue</small></div>
+                                <div style="--h:80%;--l:14%"><span></span><small>Vie</small></div>
+                                <div style="--h:90%;--l:4%"><span></span><small>Sáb</small></div>
+                                <div style="--h:30%;--l:0%"><span></span><small>Dom</small></div>
+                                <div style="--h:84%;--l:10%"><span></span><small>Lun</small></div>
+                                <div style="--h:92%;--l:3%"><span></span><small>Mar</small></div>
+                                <div style="--h:88%;--l:7%"><span></span><small>Mié</small></div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tour-copy">
+                        <h3>Sabes cómo va tu día sin salir de tu oficina, o de tu casa</h3>
+                        <ul class="checks">
+                            <li>Asistencia, retardos y faltas del día en una sola vista.</li>
+                            <li>Las checadas aparecen en cuanto alguien pone su rostro o su huella.</li>
+                            <li>Estado de cada reloj: en línea, desconectado o con pendientes.</li>
+                            <li>Funciona en computadora, tableta y celular.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Tarjeta de tiempos -->
+                <div class="tour-panel" data-tour-panel="tarjeta">
+                    <div class="mock">
+                        <table class="mock-table">
+                            <thead><tr><th>Empleado</th><th>Lun</th><th>Mar</th><th>Mié</th><th>Total</th></tr></thead>
+                            <tbody>
+                                <tr><td>Ana Gómez</td><td><span class="chip ok">08:51<br>18:18</span></td><td><span class="chip late">09:38<br>14:07</span></td><td><span class="chip ok">08:48<br>18:02</span></td><td><b>25:46</b></td></tr>
+                                <tr><td>Carlos Soto</td><td><span class="chip ok">05:48<br>14:38</span></td><td><span class="chip ok">05:55<br>13:52</span></td><td><span class="chip inc">Incap.</span></td><td><b>16:47</b></td></tr>
+                                <tr><td>Daniela Reyes</td><td><span class="chip rest">Descanso</span></td><td><span class="chip ok">13:59<br>20:51</span></td><td><span class="chip miss">14:02<br>—</span></td><td><b>6:52</b></td></tr>
+                                <tr><td>Jorge Ramírez</td><td><span class="chip ok">05:58<br>14:36</span></td><td><span class="chip ok">06:00<br>14:10</span></td><td><span class="chip abs">Falta</span></td><td><b>16:48</b></td></tr>
+                            </tbody>
+                        </table>
+                        <div class="mock-legend"><span class="chip ok">a tiempo</span><span class="chip late">retardo</span><span class="chip miss">falta checada</span><span class="chip abs">falta</span><span class="chip inc">incidencia</span></div>
+                    </div>
+                    <div class="tour-copy">
+                        <h3>La semana de cada persona, ya calculada</h3>
+                        <ul class="checks">
+                            <li>Horarios por turno con tolerancia de retardo configurable.</li>
+                            <li>Horas ordinarias y extra separadas automáticamente.</li>
+                            <li>Vacaciones, incapacidades y permisos que justifican el día.</li>
+                            <li>Turnos nocturnos y checadas duplicadas resueltos por el sistema.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Relojes -->
+                <div class="tour-panel" data-tour-panel="relojes">
+                    <div class="mock">
+                        <div class="mock-card mock-devices">
+                            <div class="dev"><i class="ti ti-device-tablet"></i><div><b>Entrada matriz</b><small>SpeedFace · 42 usuarios</small></div><span class="pill pill-green"><i class="dot dot-green"></i> En línea</span></div>
+                            <div class="dev"><i class="ti ti-device-tablet"></i><div><b>Sucursal Centro</b><small>Huella · 18 usuarios</small></div><span class="pill pill-green"><i class="dot dot-green"></i> En línea</span></div>
+                            <div class="dev"><i class="ti ti-device-tablet"></i><div><b>Bodega</b><small>Rostro · 9 usuarios</small></div><span class="pill pill-gray"><i class="dot dot-gray"></i> Hace 2 h</span></div>
+                        </div>
+                        <div class="mock-toast"><i class="ti ti-refresh"></i><div><b>Alta enviada a 3 relojes</b><small>María Rodríguez · #41 · en cola para su siguiente conexión</small></div></div>
+                    </div>
+                    <div class="tour-copy">
+                        <h3>Das de alta una vez y el reloj se actualiza solo</h3>
+                        <ul class="checks">
+                            <li>Altas, cambios y bajas viajan solos a todos tus relojes.</li>
+                            <li>¿Ya tenías gente registrada en el reloj? La importamos.</li>
+                            <li>Sucursales, departamentos y horarios a tu medida.</li>
+                            <li>Si se va el Internet, el reloj guarda las checadas y las envía al volver.</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Reportes -->
+                <div class="tour-panel" data-tour-panel="reportes">
+                    <div class="mock">
+                        <div class="mock-card">
+                            <div class="mock-card-title">Registro de jornada · 1 al 15 de diciembre</div>
+                            <div class="mock-exports">
+                                <span><i class="ti ti-file-type-pdf"></i> PDF</span>
+                                <span><i class="ti ti-file-type-csv"></i> CSV / Excel</span>
+                                <span><i class="ti ti-braces"></i> JSON</span>
+                            </div>
+                            <div class="mock-sum">
+                                <div><small>Horas ordinarias</small><b>3,184 h</b></div>
+                                <div><small>Horas extra</small><b>96 h</b></div>
+                                <div><small>Retardos</small><b>27</b></div>
+                                <div><small>Faltas</small><b>4</b></div>
+                            </div>
+                        </div>
+                        <div class="mock-toast warn"><i class="ti ti-alert-triangle"></i><div><b>2 personas pasaron de 46 h esta semana</b><small>Revisa antes de cerrar la nómina</small></div></div>
+                    </div>
+                    <div class="tour-copy">
+                        <h3>Reportes listos para tu nómina y para la autoridad</h3>
+                        <ul class="checks">
+                            <li>Resumen por periodo: horas, retardos, faltas e incidencias.</li>
+                            <li>Exportación a PDF, CSV (Excel) y JSON.</li>
+                            <li>Registro de jornada con los datos que pide la STPS.</li>
+                            <li>Filtros por sucursal, departamento o persona.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Todas las funciones -->
+        <div class="features">
+            <div class="feature reveal"><i class="ti ti-bolt"></i><h3>Checadas en tiempo real</h3><p>Conexión directa del reloj a la nube por ADMS. Nada que descargar.</p></div>
+            <div class="feature reveal"><i class="ti ti-clock-cog"></i><h3>Horarios y tolerancias</h3><p>Turnos matutinos, vespertinos o nocturnos, días de descanso y tolerancia por turno.</p></div>
+            <div class="feature reveal"><i class="ti ti-beach"></i><h3>Incidencias</h3><p>Vacaciones, incapacidades, permisos con y sin goce, festivos y teletrabajo.</p></div>
+            <div class="feature reveal"><i class="ti ti-hand-finger"></i><h3>Checada manual con motivo</h3><p>Si alguien olvidó checar, se agrega a mano y queda registrado quién lo hizo y por qué.</p></div>
+            <div class="feature reveal"><i class="ti ti-building-store"></i><h3>Varias sucursales</h3><p>Cada reloj en su sucursal y todo en un solo reporte consolidado.</p></div>
+            <div class="feature reveal"><i class="ti ti-users-group"></i><h3>Usuarios con permisos</h3><p>Propietario, administrador o solo consulta. Cada quien ve lo que le toca.</p></div>
+            <div class="feature reveal"><i class="ti ti-device-mobile"></i><h3>Desde el celular</h3><p>El sistema se adapta a cualquier pantalla. Revisa la asistencia donde estés.</p></div>
+            <div class="feature reveal"><i class="ti ti-shield-check"></i><h3>Datos seguros</h3><p>Cada empresa ve solo su información. Los registros originales nunca se borran.</p></div>
+        </div>
+    </div>
+</section>
+
+<!-- LEY -->
+<section class="section section-dark" id="ley">
+    <div class="hero-bg" aria-hidden="true"><span class="glow glow-3"></span></div>
+    <div class="container law-grid">
+        <div class="law-intro reveal">
+            <span class="eyebrow eyebrow-dark"><i class="ti ti-scale"></i> Cumplimiento normativo</span>
+            <h2>Listo para el registro electrónico de la jornada laboral</h2>
+            <p>La Ley Federal del Trabajo obliga a los patrones a llevar un registro electrónico de la jornada de sus trabajadores, y la STPS publicó cómo debe ser. Attendio está construido sobre esas reglas.</p>
+            <div class="countdown" data-countdown>
+                <div class="countdown-label" data-countdown-label>Faltan para la jornada máxima de 46 horas</div>
+                <div class="countdown-nums">
+                    <div><b data-cd="d">00</b><small>días</small></div>
+                    <div><b data-cd="h">00</b><small>horas</small></div>
+                    <div><b data-cd="m">00</b><small>min</small></div>
+                    <div><b data-cd="s">00</b><small>seg</small></div>
+                </div>
+            </div>
+            <p class="law-source">LFT art. 132 fr. XXXIV · Disposiciones de la STPS (DOF 16/12/2026). Esta información es orientativa y no sustituye la asesoría legal.</p>
+        </div>
+        <div class="law-items">
+            <div class="law-item reveal"><i class="ti ti-id-badge-2"></i><div><h3>Datos que exige la ley</h3><p>Razón social, RFC y registro patronal; nombre, CURP y puesto del trabajador.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-shield-lock"></i><div><h3>Registro original intacto</h3><p>Las checadas nunca se borran. Cada ajuste guarda motivo, autor y fecha.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-clock-hour-4"></i><div><h3>Jornada completa por día</h3><p>Entrada, salida, horas ordinarias y extra, incidencias y descansos.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-file-export"></i><div><h3>PDF, CSV y JSON</h3><p>El registro de jornada listo para entregar cuando la autoridad lo pida.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-wifi-off"></i><div><h3>Registro alternativo</h3><p>Si falla la red, el reloj guarda y reenvía; también hay checada manual.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-fingerprint"></i><div><h3>Biométricos opcionales</h3><p>Con aviso de privacidad y consentimiento de cada trabajador.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-building-community"></i><div><h3>Presencial y teletrabajo</h3><p>Modalidad presencial, híbrida o remota por empleado.</p></div></div>
+            <div class="law-item reveal"><i class="ti ti-alert-triangle"></i><div><h3>Jornada de 46 horas</h3><p>Alertas de las semanas que rebasan el máximo vigente desde 2027.</p></div></div>
+        </div>
+    </div>
+</section>
+
+<!-- CALCULADORA -->
+<section class="section" id="calculadora">
+    <div class="container calc-grid">
+        <div class="calc-copy reveal">
+            <span class="eyebrow">Haz la cuenta</span>
+            <h2>¿Cuánto te cuestan los minutos que nadie revisa?</h2>
+            <p>Cinco minutos tarde todos los días parecen poco. Multiplicados por tu equipo y por un mes, se notan en la nómina.</p>
+            <div class="calc-field">
+                <label for="cEmp">Empleados <output data-out="cEmp">20</output></label>
+                <input type="range" id="cEmp" min="3" max="300" value="20">
+            </div>
+            <div class="calc-field">
+                <label for="cSal">Salario diario promedio <output data-out="cSal">$450</output></label>
+                <input type="range" id="cSal" min="300" max="1500" step="10" value="450">
+            </div>
+            <div class="calc-field">
+                <label for="cMin">Minutos no trabajados por persona al día <output data-out="cMin">5 min</output></label>
+                <input type="range" id="cMin" min="1" max="30" value="5">
+            </div>
+        </div>
+        <div class="calc-result reveal">
+            <div class="calc-big">
+                <small>Tiempo pagado que no se trabajó, al mes</small>
+                <b data-calc-loss>$0</b>
+                <span data-calc-hours>0 horas</span>
+            </div>
+            <div class="calc-vs">
+                <div><small>Plan recomendado</small><b data-calc-plan>Profesional</b></div>
+                <div><small>Costo mensual</small><b data-calc-price>$899</b></div>
+            </div>
+            <div class="calc-roi" data-calc-roi>Attendio se paga solo.</div>
+            <p class="calc-note">Estimación ilustrativa con 24 días laborables al mes y jornada de 8 horas. No incluye el tiempo que tu equipo dedica a capturar asistencia.</p>
+            <a href="#contacto" class="btn btn-primary w-100">Quiero verlo con mis números</a>
+        </div>
+    </div>
+</section>
+
+<!-- PRECIOS -->
+<section class="section section-soft" id="precios">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Precios</span>
+            <h2>Un plan para cada tamaño de negocio</h2>
+            <p>Pago mensual en pesos mexicanos. Sin costo por licencias ni servidores.</p>
+        </div>
+
+        <div class="plan-picker reveal">
+            <label for="pEmp">¿Cuántas personas checan en tu negocio? <output data-out="pEmp">20</output></label>
+            <input type="range" id="pEmp" min="1" max="300" value="20">
+        </div>
+
+        <div class="plans">
+            <article class="plan reveal" data-plan="25">
+                <h3>Básico</h3>
+                <p class="plan-for">Para un negocio con un solo reloj.</p>
+                <div class="plan-price"><span>$</span>599<small>MXN/mes</small></div>
+                <ul class="checks">
+                    <li>Hasta <b>25 empleados</b></li>
+                    <li><b>1</b> reloj checador</li>
+                    <li>Tablero en vivo y reportes</li>
+                    <li>Registro de jornada LFT</li>
+                    <li>Soporte por correo y WhatsApp</li>
+                </ul>
+                <a href="#contacto" class="btn btn-outline w-100" data-plan-cta="Básico">Elegir Básico</a>
+            </article>
+            <article class="plan plan-featured reveal" data-plan="75">
+                <span class="plan-badge">Más elegido</span>
+                <h3>Profesional</h3>
+                <p class="plan-for">Para pymes con varias sucursales.</p>
+                <div class="plan-price"><span>$</span>899<small>MXN/mes</small></div>
+                <ul class="checks">
+                    <li>Hasta <b>75 empleados</b></li>
+                    <li>Hasta <b>3</b> relojes checadores</li>
+                    <li>Sucursales y departamentos</li>
+                    <li>Incidencias y horas extra</li>
+                    <li>Usuarios con permisos</li>
+                </ul>
+                <a href="#contacto" class="btn btn-primary w-100" data-plan-cta="Profesional">Elegir Profesional</a>
+            </article>
+            <article class="plan reveal" data-plan="300">
+                <h3>Empresarial</h3>
+                <p class="plan-for">Para operaciones con más personal.</p>
+                <div class="plan-price"><span>$</span>1,999<small>MXN/mes</small></div>
+                <ul class="checks">
+                    <li>Hasta <b>300 empleados</b></li>
+                    <li>Hasta <b>10</b> relojes checadores</li>
+                    <li>Todo lo del plan Profesional</li>
+                    <li>Exportación para nómina</li>
+                    <li>Atención prioritaria</li>
+                </ul>
+                <a href="#contacto" class="btn btn-outline w-100" data-plan-cta="Empresarial">Elegir Empresarial</a>
+            </article>
+        </div>
+        <p class="plans-note reveal">Precios más IVA. ¿Más de 300 empleados o necesitas el reloj? <a href="#contacto">Te armamos una propuesta</a>, incluyendo la venta del equipo.</p>
+    </div>
+</section>
+
+<!-- GIROS -->
+<section class="section section-tight">
+    <div class="container">
+        <div class="section-head reveal">
+            <span class="eyebrow">Para tu giro</span>
+            <h2>Hecho para los negocios que mueven a México</h2>
+        </div>
+        <div class="industries reveal">
+            <span><i class="ti ti-tools-kitchen-2"></i> Restaurantes y cafeterías</span>
+            <span><i class="ti ti-bread"></i> Panaderías</span>
+            <span><i class="ti ti-shopping-cart"></i> Tiendas y retail</span>
+            <span><i class="ti ti-building-factory-2"></i> Talleres y manufactura</span>
+            <span><i class="ti ti-stethoscope"></i> Clínicas y consultorios</span>
+            <span><i class="ti ti-briefcase"></i> Despachos y oficinas</span>
+            <span><i class="ti ti-school"></i> Escuelas</span>
+            <span><i class="ti ti-truck"></i> Logística y bodegas</span>
+            <span><i class="ti ti-building-skyscraper"></i> Construcción</span>
+            <span><i class="ti ti-gas-station"></i> Gasolineras</span>
+        </div>
+    </div>
+</section>
+
+<!-- PREGUNTAS -->
+<section class="section section-soft" id="preguntas">
+    <div class="container faq-grid">
+        <div class="section-head section-head-left reveal">
+            <span class="eyebrow">Preguntas frecuentes</span>
+            <h2>Lo que nos preguntan antes de empezar</h2>
+            <p>¿No encuentras tu duda? <a href="#contacto">Escríbenos</a> y te respondemos el mismo día hábil.</p>
+        </div>
+        <div class="faq reveal">
+            <details open>
+                <summary>¿Qué relojes checadores son compatibles?</summary>
+                <p>Los relojes ZKTeco que tienen la función ADMS (también llamada Push o «servidor en la nube»), como muchos modelos de las series SpeedFace, MB y uFace. Antes de contratar revisamos tu modelo. Si no tienes reloj, te recomendamos el adecuado y te lo vendemos ya configurado.</p>
+            </details>
+            <details>
+                <summary>Ya tengo un reloj ZKTeco, ¿lo puedo usar?</summary>
+                <p>Sí, si es compatible con ADMS. Lo configuramos para que se conecte a Attendio e importamos a las personas que ya tenía registradas, con sus huellas y rostros.</p>
+            </details>
+            <details>
+                <summary>¿Qué pasa si se va el Internet?</summary>
+                <p>El reloj sigue funcionando y guarda las checadas en su memoria. Cuando regresa la conexión las envía solas, sin que nadie haga nada.</p>
+            </details>
+            <details>
+                <summary>¿Necesito instalar algo en mi computadora?</summary>
+                <p>No. Attendio funciona desde el navegador, en computadora, tableta o celular. El reloj solo necesita Internet por cable o wifi.</p>
+            </details>
+            <details>
+                <summary>¿Cumple con el registro electrónico de jornada?</summary>
+                <p>Attendio guarda los datos que piden la LFT y las disposiciones de la STPS: datos del patrón y del trabajador, entradas, salidas, horas ordinarias y extra, incidencias y descansos. Conserva el registro original con su historial de cambios y lo exporta a PDF, CSV y JSON.</p>
+            </details>
+            <details>
+                <summary>¿Hay plazo forzoso?</summary>
+                <p>No. Pagas mes a mes y puedes cancelar cuando quieras. Si cancelas, te entregamos tus registros para que los conserves como pide la ley.</p>
+            </details>
+            <details>
+                <summary>¿Facturan?</summary>
+                <p>Sí, emitimos factura (CFDI) cada mes.</p>
+            </details>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACTO -->
+<section class="section section-dark" id="contacto">
+    <div class="hero-bg" aria-hidden="true"><span class="glow glow-1"></span></div>
+    <div class="container contact-grid">
+        <div class="contact-copy reveal">
+            <span class="eyebrow eyebrow-dark">Demo gratis</span>
+            <h2>Ve Attendio funcionando con un reloj real</h2>
+            <p>En 20 minutos te mostramos el sistema, revisamos tu reloj (si ya tienes uno) y te decimos qué plan te conviene. Sin compromiso.</p>
+            <ul class="contact-points">
+                <li><i class="ti ti-video"></i> Por videollamada o en tu negocio</li>
+                <li><i class="ti ti-device-tablet-search"></i> Revisamos si tu reloj es compatible</li>
+                <li><i class="ti ti-receipt"></i> Cotización formal con IVA</li>
+            </ul>
+        </div>
+        <form class="contact-form reveal" id="contactForm" action="contacto.php" method="post" novalidate>
+            <div class="form-row">
+                <label>Nombre<input type="text" name="nombre" required autocomplete="name" placeholder="¿Cómo te llamas?"></label>
+                <label>Empresa<input type="text" name="empresa" required autocomplete="organization" placeholder="Nombre del negocio"></label>
+            </div>
+            <div class="form-row">
+                <label>WhatsApp o teléfono<input type="tel" name="telefono" required autocomplete="tel" placeholder="10 dígitos"></label>
+                <label>Correo<input type="email" name="correo" autocomplete="email" placeholder="tu@empresa.mx"></label>
+            </div>
+            <div class="form-row">
+                <label>Empleados
+                    <select name="empleados" required>
+                        <option value="">Selecciona…</option>
+                        <option>1 a 10</option><option>11 a 25</option><option>26 a 75</option><option>76 a 300</option><option>Más de 300</option>
+                    </select>
+                </label>
+                <label>Plan de interés
+                    <select name="plan" id="planSelect">
+                        <option value="">Aún no sé</option><option>Básico</option><option>Profesional</option><option>Empresarial</option>
+                    </select>
+                </label>
+            </div>
+            <label>¿Ya tienes reloj checador?
+                <select name="reloj">
+                    <option>No, necesito uno</option><option>Sí, ZKTeco</option><option>Sí, de otra marca</option><option>No estoy seguro</option>
+                </select>
+            </label>
+            <label>Comentarios<textarea name="mensaje" rows="3" placeholder="Sucursales, horarios, lo que quieras contarnos"></textarea></label>
+            <input type="text" name="sitio_web" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+            <label class="check"><input type="checkbox" name="acepto" value="1" required> <span>Acepto que Attendio use estos datos para contactarme sobre mi solicitud, conforme al <a href="aviso-de-privacidad.html" target="_blank">aviso de privacidad</a>.</span></label>
+            <button type="submit" class="btn btn-primary btn-lg w-100"><i class="ti ti-send"></i> Solicitar demo</button>
+            <div class="form-msg" id="formMsg" role="status"></div>
+        </form>
+    </div>
+</section>
+
+</main>
+
+<!-- PIE -->
+<footer class="footer">
+    <div class="container footer-grid">
+        <div class="footer-brand">
+            <img src="assets/img/logo_w.png" alt="Attendio" class="footer-logo">
+            <p>Control de asistencia en la nube para pymes en México, con relojes checadores ZKTeco.</p>
+        </div>
+        <div>
+            <h4>Producto</h4>
+            <a href="#como-funciona">Cómo funciona</a>
+            <a href="#funciones">Funciones</a>
+            <a href="#precios">Precios</a>
+            <a href="https://app.attendio.mx/">Entrar al sistema</a>
+        </div>
+        <div>
+            <h4>Recursos</h4>
+            <a href="#ley">Registro electrónico de jornada</a>
+            <a href="#calculadora">Calculadora</a>
+            <a href="#preguntas">Preguntas frecuentes</a>
+        </div>
+        <div>
+            <h4>Contacto</h4>
+            <a href="#contacto">Agenda una demo</a>
+            <a href="mailto:hola@attendio.mx">hola@attendio.mx</a>
+            <a href="#" data-wa-link hidden><i class="ti ti-brand-whatsapp"></i> WhatsApp</a>
+            <a href="aviso-de-privacidad.html">Aviso de privacidad</a>
+        </div>
+    </div>
+    <div class="container footer-bottom">
+        <span>© <span data-year>2026</span> Attendio · attendio.mx · <a href="aviso-de-privacidad.html">Aviso de privacidad</a></span>
+        <a href="https://ninubo.com" class="ninubo" target="_blank" rel="noopener">Un proyecto de <b>ninubo.com</b> <i class="ti ti-external-link"></i></a>
+    </div>
+</footer>
+
+<a href="#" class="float-wa" id="floatWa" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp" hidden><i class="ti ti-brand-whatsapp"></i></a>
+<a href="#contacto" class="float-cta" id="floatCta"><i class="ti ti-calendar-event"></i><span>Agenda una demo</span></a>
+
+<script src="assets/js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+Options -Indexes
+DirectoryIndex index.html
+
+# Archivos internos: nunca se sirven
+<FilesMatch "^(config(\.local)?\.php|.*\.md|.*\.sh|\.gitignore)$">
+    Require all denied
+</FilesMatch>
+RedirectMatch 404 /\.git
+
+# Forzar HTTPS y dominio sin www (solo en producción)
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteCond %{HTTP_HOST} ^(www\.)?attendio\.mx$ [NC]
+    RewriteCond %{HTTPS} !=on
+    RewriteCond %{HTTP:X-Forwarded-Proto} !https
+    RewriteRule ^ https://attendio.mx%{REQUEST_URI} [L,R=301]
+    RewriteCond %{HTTP_HOST} ^www\.attendio\.mx$ [NC]
+    RewriteRule ^ https://attendio.mx%{REQUEST_URI} [L,R=301]
+</IfModule>
+
+<IfModule mod_expires.c>
+    ExpiresActive On
+    ExpiresByType text/css "access plus 7 days"
+    ExpiresByType application/javascript "access plus 7 days"
+    ExpiresByType image/png "access plus 30 days"
+    ExpiresByType image/svg+xml "access plus 30 days"
+    ExpiresByType font/woff2 "access plus 30 days"
+</IfModule>
