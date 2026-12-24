@@ -24,7 +24,7 @@ mkdir -p ~/repos && cd ~/repos
 git clone https://github.com/serge701/attendio.mx.git
 # Si public_html tiene archivos de antes, respáldalos primero:
 #   mv ~/public_html ~/public_html.bak-$(date +%F) && mkdir ~/public_html
-bash ~/repos/attendio.mx/deploy.sh
+TARGET=~/attendio.mx bash ~/repos/attendio.mx/deploy.sh
 ```
 Si attendio.mx es un **dominio adicional** y no el principal de la cuenta, usa su carpeta
 (cPanel → Dominios muestra la "raíz del documento"):
@@ -43,7 +43,7 @@ PHP
 ### Cada actualización
 Sube los cambios a GitHub (`git push`) y en la Terminal de HostGator:
 ```bash
-bash ~/repos/attendio.mx/deploy.sh
+TARGET=~/attendio.mx bash ~/repos/attendio.mx/deploy.sh
 ```
 Atajo opcional: `echo "alias deploy-attendio='bash ~/repos/attendio.mx/deploy.sh'" >> ~/.bashrc`
 
